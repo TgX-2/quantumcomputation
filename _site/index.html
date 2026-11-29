@@ -909,6 +909,34 @@ QUANTUM COMPUTATION & QUANTUM INFORMATION · 10周年記念版
 <section id="読みたいところから" class="level2">
 <h2 class="anchored" data-anchor-id="読みたいところから">読みたいところから</h2>
 <div class="home-intro">
+<p>Chương 5 : Biến đổi Fourier lượng tử</p>
+</div>
+<p>Và các ứng dụng của nó trong phân tích thừa số nguyên tố và giải quyết HSP. Nhưng mà phải dựa trên một bài toán có một quy luật, nếu không có quy luật thì phải sử dụng thuật toán ở chương sau.</p>
+<p>Tốc độ tăng tốc nhanh một cách đáng kể, giảm độ phức tạp thời gian từ hàm mũ xuống hàm đa thức.</p>
+<div class="home-grid">
+<section id="the-quantum-fourier-transform" class="level3 home-card">
+<h3 class="anchored" data-anchor-id="the-quantum-fourier-transform"><a href="./note/qft/1.html">The quantum Fourier transform →</a></h3>
+<p>Từ một biến liên tục, tách thành tích tensor n quả cầu bloch tùy ý, với độ chính xác tùy ý.</p>
+</section>
+<section id="quantum-phase-estimation" class="level3 home-card">
+<h3 class="anchored" data-anchor-id="quantum-phase-estimation"><a href="./note/qft/2.html">Quantum phase estimation →</a></h3>
+<p>Ứng dụng đầu tiên của QFT, ước lượng pha lượng tử.</p>
+</section>
+<section id="applications-order-finding-and-factoring" class="level3 home-card">
+<h3 class="anchored" data-anchor-id="applications-order-finding-and-factoring"><a href="./note/qft/3.html">Applications: order-finding and factoring →</a></h3>
+<p>Dùng t thanh qubit, ghi lại pha của một qubit nào đó bằng phase kickback. Áp dụng cấu trúc của <span class="math inline">\text{QFT}^\dagger</span> để dịch ngược lại pha đó thành số cụ thể.</p>
+</section>
+<section id="general-applications-of-the-quantum-fourier-transform" class="level3 home-card">
+<h3 class="anchored" data-anchor-id="general-applications-of-the-quantum-fourier-transform"><a href="./note/qft/4.html">General applications of the quantum Fourier transform →</a></h3>
+<p>Tổng quát hóa thuật toán tìm bậc thành 3 lớp bài toán đại số cốt lõi:</p>
+<ul>
+<li><strong>Tìm chu kỳ (period-finding):</strong> xác định chu kỷ <span class="math inline">r</span> của một hàm tuần hoàn <span class="math inline">f(x + r) = f(x)</span> chỉ với <span class="math inline">O(1)</span> lần gọi hàm.</li>
+<li><strong>Bài toán Logarit rời rạc (Discrete Logarithm):</strong> Tìm số mũ nguyên <span class="math inline">s</span> thỏa mãn <span class="math inline">b = a^s</span>, bằng cách áp duingj QFT hai chiều trên thanh ghi.</li>
+<li><strong>Bài toán nhóm con ẩn (Hidden Subgroup Problem - HSP):</strong> tổng quát hóa, chứng minh rằng tìm bậc, tìm chu kỳ, logarit rời rạc đều là trường hợp riêng của bài toán tìm nhóm con ẩn H bên trong một nhóm giao hoán hữu hạn G.</li>
+</ul>
+</section>
+</div>
+<div class="home-intro">
 <p>Chương 6 : Tìm kiếm lượng tử</p>
 </div>
 <p>Đọc cho vui thôi, chứ việc tìm kiếm lượng tử trên một tập cổ điển là một điều ngu ngốc.</p>
@@ -923,7 +951,7 @@ QUANTUM COMPUTATION & QUANTUM INFORMATION · 10周年記念版
 </section>
 <section id="quantum-counting" class="level3 home-card">
 <h3 class="anchored" data-anchor-id="quantum-counting"><a href="./note/quantumsearchalgorithms/3.html">Quantum counting →</a></h3>
-<p>Việc phải biết số lần quay và quay như thế nào liên quan đến số lượng nghiệm M, việc mà phải dùng QFT để đếm. Ta biết rằng <span class="math inline">\sin^2 \theta = \frac M N</span>, các eigenvalue của Grover operator có dạng <span class="math inline">\lambda_{\pm} = e^{i\pm2i\theta}</span>, vì vậy nếu xác định được <span class="math inline">2\theta</span> bằng QPE thì ta có thể suy ra <span class="math inline">M = N\sin^2\theta</span></p>
+<p>Việc phải biết số lần quay và quay như thế nào liên quan đến số lượng nghiệm M, việc mà phải dùng một chút liên quan đến QFT để đếm. Ta biết rằng <span class="math inline">\sin^2 \theta = \frac M N</span>, các eigenvalue của Grover operator có dạng <span class="math inline">\lambda_{\pm} = e^{i\pm2i\theta}</span>, vì vậy nếu xác định được <span class="math inline">2\theta</span> bằng QPE thì ta có thể suy ra <span class="math inline">M = N\sin^2\theta</span>.</p>
 </section>
 <section id="speeding-up-the-solution-of-np-complete-problems" class="level3 home-card">
 <h3 class="anchored" data-anchor-id="speeding-up-the-solution-of-np-complete-problems"><a href="./note/quantumsearchalgorithms/4.html">Speeding up the solution of NP-complete problems →</a></h3>

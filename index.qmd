@@ -103,6 +103,44 @@ QUANTUM COMPUTATION & QUANTUM INFORMATION · 10周年記念版
 ## 読みたいところから
  
 ::: {.home-intro}
+Chương 5 : Biến đổi Fourier lượng tử
+:::
+
+Và các ứng dụng của nó trong phân tích thừa số nguyên tố và giải quyết HSP. Nhưng mà phải dựa trên một bài toán có một quy luật, nếu không có quy luật thì phải sử dụng thuật toán ở chương sau.
+
+Tốc độ tăng tốc nhanh một cách đáng kể, giảm độ phức tạp thời gian từ hàm mũ xuống hàm đa thức.
+
+::: {.home-grid}
+::: {.home-card}
+### [The quantum Fourier transform →](note/qft/1.qmd)
+QFT là phép biến đổi Fourier rời rạc trên không gian Hilbert \(N=2^n\) chiều, có thể được phân rã thành các cổng Hadamard, controlled-phase và SWAP. Khi đầu vào là một trạng thái cơ sở, đầu ra có thể biểu diễn thành tích tensor của các trạng thái một qubit với các góc pha được xác định bởi biểu diễn nhị phân của đầu vào.
+:::
+
+::: {.home-card}
+### [Quantum phase estimation →](note/qft/2.qmd)
+Ứng dụng đầu tiên của QFT, ước lượng pha lượng tử.
+:::
+
+::: {.home-card}
+### [Applications: order-finding and factoring →](note/qft/3.qmd)
+Dùng t thanh qubit, ghi lại pha của một qubit nào đó bằng phase kickback. Áp dụng cấu trúc của $\text{QFT}^\dagger$ để dịch ngược lại pha đó thành số cụ thể.
+:::
+
+::: {.home-card}
+### [General applications of the quantum Fourier transform →](note/qft/4.qmd)
+Tổng quát hóa thuật toán tìm bậc thành 3 lớp bài toán đại số cốt lõi: 
+
+* **Tìm chu kỳ (period-finding):** xác định chu kỷ $r$ của một hàm tuần hoàn $f(x + r) = f(x)$ chỉ với $O(1)$ lần gọi hàm.
+* **Bài toán Logarit rời rạc (Discrete Logarithm):** Tìm số mũ nguyên $s$ thỏa mãn $b = a^s$, bằng cách áp duingj QFT hai chiều trên thanh ghi.
+* **Bài toán nhóm con ẩn (Hidden Subgroup Problem - HSP):** tổng quát hóa, chứng minh rằng tìm bậc, tìm chu kỳ, logarit rời rạc đều là trường hợp riêng của bài toán tìm nhóm con ẩn H bên trong một nhóm giao hoán hữu hạn G.
+:::
+:::
+
+
+
+
+
+::: {.home-intro}
 Chương 6 : Tìm kiếm lượng tử
 :::
 
@@ -122,7 +160,7 @@ Thay vì lặp các cổng rời rạc, có thể thực hiện tìm kiếm Grov
 
 ::: {.home-card}
 ### [Quantum counting →](note/quantumsearchalgorithms/3.qmd) 
-Việc phải biết số lần quay và quay như thế nào liên quan đến số lượng nghiệm M, việc mà phải dùng QFT để đếm. Ta biết rằng $\sin^2 \theta = \frac M N$, các eigenvalue của Grover operator có dạng $\lambda_{\pm} = e^{i\pm2i\theta}$, vì vậy nếu xác định được $2\theta$ bằng QPE thì ta có thể suy ra $M = N\sin^2\theta$
+Việc phải biết số lần quay và quay như thế nào liên quan đến số lượng nghiệm M, việc mà phải dùng một chút liên quan đến QFT để đếm. Ta biết rằng $\sin^2 \theta = \frac M N$, các eigenvalue của Grover operator có dạng $\lambda_{\pm} = e^{i\pm2i\theta}$, vì vậy nếu xác định được $2\theta$ bằng QPE thì ta có thể suy ra $M = N\sin^2\theta$.
 :::
 
 ::: {.home-card}
