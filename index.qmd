@@ -113,7 +113,7 @@ Tốc độ tăng tốc nhanh một cách đáng kể, giảm độ phức tạp
 ::: {.home-grid}
 ::: {.home-card}
 ### [The quantum Fourier transform →](note/qft/1.qmd)
-QFT là phép biến đổi Fourier rời rạc trên không gian Hilbert \(N=2^n\) chiều, có thể được phân rã thành các cổng Hadamard, controlled-phase và SWAP. Khi đầu vào là một trạng thái cơ sở, đầu ra có thể biểu diễn thành tích tensor của các trạng thái một qubit với các góc pha được xác định bởi biểu diễn nhị phân của đầu vào.
+QFT là phép biến đổi Fourier rời rạc trên không gian Hilbert $N=2^n$ chiều, có thể được phân rã thành các cổng Hadamard, controlled-phase và SWAP. Khi đầu vào là một trạng thái cơ sở, đầu ra có thể biểu diễn thành tích tensor của các trạng thái một qubit với các góc pha được xác định bởi biểu diễn nhị phân của đầu vào.
 :::
 
 ::: {.home-card}
@@ -123,7 +123,7 @@ QFT là phép biến đổi Fourier rời rạc trên không gian Hilbert \(N=2^
 
 ::: {.home-card}
 ### [Applications: order-finding and factoring →](note/qft/3.qmd)
-Dùng t thanh qubit, ghi lại pha của một qubit nào đó bằng phase kickback. Áp dụng cấu trúc của $\text{QFT}^\dagger$ để dịch ngược lại pha đó thành số cụ thể.
+Dùng một thanh ghi t qubit để ước lượng eigenphase của một unitary operator bằng phase kickback. Áp dụng cấu trúc của $\text{QFT}^\dagger$ để dịch ngược lại pha đó thành số cụ thể.
 :::
 
 ::: {.home-card}

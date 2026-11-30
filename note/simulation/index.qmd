@@ -10,6 +10,52 @@ format:
     toc-location: right
 ---
 
+# Mô-đun 1: Đại số tuyến tính Toán tử & Phân rã Khối (Quan trọng nhất)
+
+Cần học:Phép chiếu trực giao ($\hat{\Pi}^2 = \hat{\Pi}$, $\hat{\Pi}^\dagger = \hat{\Pi}$) và phép phản xạ ($2\hat{\Pi} - \hat{I}$).Ma trận khối (Block matrices) và tích tensor ($\otimes$).Khai triển phổ (Spectral decomposition) của ma trận Hermite/Unitary và Khai triển giá trị suy biến (SVD): $\hat{A} = \hat{U}\hat{\Sigma}\hat{V}^\dagger$.Đại số nhóm $\text{SU}(2)$ (nhân các ma trận đơn vị $2 \times 2$) và Bổ đề Jordan về hai phép chiếu (xem mục 3 bên dưới).Bỏ qua (không cần học): Hình học giải tích không gian $\mathbb{R}^3$, quy tắc Cramer, dạng chuẩn Jordan cho ma trận suy biến không chéo hóa được, giải tích hàm vô hạn chiều phức tạp.
+
+# Mô-đun 2: Giải tích Ma trận & Đại số Giao hoán tử
+
+Cần học:
+
+Hàm mũ ma trận $e^{\hat{A}} = \sum_{k=0}^\infty \frac{\hat{A}^k}{k!}$ và điều kiện để $e^{\hat{A}+\hat{B}} = e^{\hat{A}}e^{\hat{B}}$.
+
+Giao hoán tử $[\hat{A}, \hat{B}] = \hat{A}\hat{B} - \hat{B}\hat{A}$, giao hoán tử lồng nhau, khai triển Baker–Campbell–Hausdorff (BCH) và công thức tích phân Duhamel ($\frac{d}{dt}e^{\hat{A}(t)}$) để đánh giá phần dư khi tách hàm mũ.
+
+Chuẩn phổ ma trận (Spectral norm $\Vert{}\hat{A}\Vert{}_2$) cùng hai bất đẳng thức vàng: bất đẳng thức tam giác $\Vert{}\hat{A} + \hat{B}\Vert{} \le \Vert{}\hat{A}\Vert{} + \Vert{}\hat{B}\Vert{}$ và tính dưới nhân $\Vert{}\hat{A}\hat{B}\Vert{} \le \Vert{}\hat{A}\Vert{}\Vert{}\hat{B}\Vert{}$.
+
+Bỏ qua: Hình học vi phân trên đa tạp (Manifolds) và lý thuyết nhóm Lie trừu tượng.
+
+# Mô-đun 3: Lý thuyết Xấp xỉ & Đa thức Trực giao
+
+Cần học:
+
+Chuỗi Taylor nhiều biến và cách chặn sai số phần dư Lagrange.
+
+Chuỗi Fourier rời rạc và liên tục (căn bậc $N$ của đơn vị $e^{2\pi i k / N}$, tổng cấp số nhân $\sum_{k=0}^{N-1} e^{2\pi i jk/N} = N\delta_{j,0}$).
+
+Đa thức Chebyshev loại 1 $T_k(x) = \cos(k\arccos x)$ và khai triển Jacobi–Anger (với hàm Bessel $J_k(\tau)$) dùng để xấp xỉ $e^{-ix\tau}$ bằng đa thức bậc thấp nhất.Hệ phương trình tuyến tính Vandermonde (phép ngoại suy Richardson).
+
+Bỏ qua: Tích phân Lebesgue, lý thuyết Sturm–Liouville tổng quát, các hàm đặc biệt khác (Legendre, Hermite, Laguerre).
+
+# Mô-đun 4: Vi tích phân Nhiều biến & Chiếu Biến phân
+
+Cần học:
+
+Đạo hàm riêng của vector tham số hóa $\frac{\partial \vert{}\psi(\boldsymbol{\theta})\rangle}{\partial \theta_i}$ và quy tắc chuỗi (Chain rule).
+
+Bài toán bình phương tối thiểu tuyến tính (Linear Least Squares) để chiếu vector vận tốc lên không gian tiếp tuyến: $\min_{\dot{\boldsymbol{\theta}}} \left\Vert{} i\sum_j \dot{\theta}_j \frac{\partial\vert{}\psi\rangle}{\partial\theta_j} - \hat{H}\vert{}\psi\rangle \right\Vert{}^2 \implies M\dot{\boldsymbol{\theta}} = V$.Phương trình vi phân ma trận cấp 1: $\frac{d\hat{H}(s)}{ds} = [\hat{\eta}(s), \hat{H}(s)]$.Bỏ qua: Tích phân mặt/khối (định lý Stokes, Gauss trong giải tích vector 3D), phân loại phương trình đạo hàm riêng (PDE).
+
+# Mô-đun 5: Xác suất Rời rạc & Siêu toán tử (Superoperators)
+
+Cần học:
+
+Phân phối xác suất rời rạc $p_l = \vert{}h_l\vert{}/\lambda$, kỳ vọng tuyến tính $\mathbb{E}$, phương sai và bất đẳng thức tập trung Hoeffding.
+
+Ánh xạ tuyến tính biến ma trận thành ma trận (kênh lượng tử $\mathcal{E}(\rho) = \sum_l p_l \hat{U}_l \rho \hat{U}_l^\dagger$) và ý nghĩa của chuẩn kim cương $\Vert{}\mathcal{E}\Vert{}_\diamond$ (độ sai khác xấu nhất giữa hai kênh).
+
+Bỏ qua: Xác suất độ đo liên tục, kiểm định giả thuyết thống kê, lý thuyết chuỗi Markov ergodic.
+
 ================================================================================
  NHÁNH 1: CHIA NHỎ THỜI GIAN & LẤY MẪU NGẪU NHIÊN (Tối ưu cho NISQ / Mạch trực tiếp)
 ================================================================================
