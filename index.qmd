@@ -101,7 +101,149 @@ QUANTUM COMPUTATION & QUANTUM INFORMATION · 10周年記念版
 <section class="home-overview">
 
 ## 読みたいところから
- 
+
+::: {.home-intro}
+Chương 1: Giới thiệu và tổng quan
+:::
+
+Thuần đọc vui, nói chung là thêm để có một số góc nhìn lịch sử cho người thật sự hoàn toàn mới.
+
+::: {.home-grid}
+::: {.home-card}
+### [Global perspectives →](note/introandoverview/1.qmd)
+Lịch sử của Quantum Computation, Quantum Mechanics, Computer Science, Information Theory, Crypography. Hướng đi tương lai.
+:::
+
+::: {.home-card}
+### [Quantum bits →](note/introandoverview/2.qmd)
+Qubit là gì? Tôi đồng ý với các thầy viết sách, khi chưa thật sự chạm đến những thứ cao hơn, thì nên hiểu qubit là một đối tượng toán học. Giống như hồi xưa cứ học "1 + 1" thì phải liên tưởng là 1 quả táo cộng 1 quả táo hoặc ..., nhưng theo tôi là không nên, nên chỉ hiểu qubit là một đối tượng, chứ không nên suy nghĩ nó là gì trong thực tế, điều này sẽ giúp ít rất nhiều khi tìm hiểu lên cao.
+:::
+
+::: {.home-card}
+### [Quantum computation →](note/introandoverview/3.qmd)
+Nhập môn mạch số, nhưng ở phiên bản lượng tử. Ở chương này cũng sẽ giới thiệu trạng thái Bell, và dịch chuyển tức thời lượng tử (một thứ mà sau này chúng ta sẽ được chứng minh rằng nó không có ích gì).
+:::
+
+::: {.home-card}
+### [Quantum algorithms →](note/introandoverview/4.qmd)
+Giới thiệu một số thuật toán vô dụng Deutsch và Deutsch-Jozza, những thuật toán hiếm hoi mà phiên bản lượng tử của nó được chứng minh bằng lý thuyết rằng chạy nhanh hơn phiên bản cổ điển một cách đáng kể.
+:::
+
+::: {.home-card}
+### [Quantum algorithms summarized →](note/introandoverview/4.5.qmd)
+Giới thiệu sơ qua rất nhanh chương 5 và chương 6.
+:::
+
+::: {.home-card}
+### [Experimental quantum information processing →](note/introandoverview/5.qmd)
+:::
+
+::: {.home-card}
+### [Quantum information →](note/introandoverview/6.qmd)
+:::
+:::
+
+::: {.home-intro}
+Chương 2: Giới thiệu Cơ học lượng tử
+:::
+
+::: {.home-grid}
+::: {.home-card}
+### [Linear algebra →](note/introductiontoquantummechanics/1.qmd)
+Giới thiệu những công cụ Đại số tuyến tính cần thiết để hiểu các công thức sau này. (không có cái nào là thừa cả!)
+:::
+
+::: {.home-card}
+### [The postulates of Quantum Mechanics →](note/introductiontoquantummechanics/2.qmd)
+Hãy đọc kỹ và dành nhiều thời gian. 4 tiên đề xây dựng nên cơ học lượng tử, 2 phép đo với 2 mục đích khác nhau (POVM - Projector), và nhiều thứ khác được nhắc đến trong này.
+:::
+
+::: {.home-card}
+### [Application: superdense coding →](note/introductiontoquantummechanics/3.qmd)
+Bỏ qua cmm đi.
+:::
+
+::: {.home-card}
+### [The density operator →](note/introductiontoquantummechanics/4.qmd)
+Một góc nhìn khác khá hay để biểu diễn qubit, thay vì dùng vector, đó là dùng ma trận mật độ. Nhưng, như đã nói, là một góc nhìn khác, nên không thay thế hoàn toàn được, có những thứ vector có thể làm được, nhưng ma trận mật độ thì không, vice versa.
+:::
+
+::: {.home-card}
+### [The Schmidt decomposition and purifications →](note/introductiontoquantummechanics/5.qmd)
+:::
+
+::: {.home-card}
+### [EPR and the Bell inequality →](note/introductiontoquantummechanics/6.qmd)
+Một câu chuyện lịch sử hay, và đáng để tìm hiểu sâu hơn, rằng bố của cơ học lượng tử - Albert Eistein đã sai lầm như thế nào trong việc dự đoán một số lý thuyết về đứa con.
+:::
+:::
+
+::: {.home-intro}
+Chương 3: Giới thiệu về Khoa học máy tính
+:::
+
+Toàn bộ mọi thứ, thuật toán bảo mật, ... của khoa học máy tính, đều được xây dựng trên một giả định rằng $P\neq NP$. Tức là những bài toán nào có thể kiểm tra đáp án "một cách thuận tiện" thì chưa chắc có thể giải được "một cách thuận tiện", nhưng nếu giải được một cách thuận tiện thì có thể kiểm tra bằng cách thuận tiện.
+
+::: {.home-grid}
+::: {.home-card}
+### [Models for computation →](note/introductiontocomputerscience/1.qmd)
+Giới thiệu máy tính Turing và mạch là gì.
+:::
+
+::: {.home-card}
+### [The analysis of computational problems →](note/introductiontocomputerscience/2.qmd)
+Cái này của mấy thằng QI, không bàn tới sâu.
+:::
+
+::: {.home-card}
+### [Perspectives on computer science →](note/introductiontocomputerscience/3.qmd)
+Kết chương, và gợi ý một số bài toán nghiên cứu.
+:::
+:::
+
+::: {.home-intro}
+Chương 4: Mạch lượng tử
+:::
+
+Xây dựng một mạch lượng tử hoàn chỉnh, cổng 1 qubit + CNOT $\to$ có thể thiết kế tất cả cổng trên thế giới này, xây dựng Hamiltonian mô phỏng hệ lượng tử, ....
+
+::: {.home-grid}
+::: {.home-card}
+### [Quantum Algorithms →](note/quantumcircuits/1.qmd)
+Sự khó khăn của việc xây dựng một thuật toán dựa trên lượng tử, nhưng mà chỉ là khi áp dụng lượng tử trên cổ điển mới khó thôi, chứ lượng tử áp vào lượng tử mới bình thường. Có lẽ xu hướng của các cụ thời xưa là muốn chứng minh rằng máy tính lượng tử phải làm việc Excel nhanh gấp đa thức lần máy tính cổ điển nên mới đâm đầu vào đây.
+:::
+
+::: {.home-card}
+### [Single qubit operations →](note/quantumcircuits/2.qmd)
+Nên đọc một cách nghiêm túc Phân rã Euler, Định lý phân rã ZY, và hệ quả.
+:::
+
+::: {.home-card}
+### [Controlled operations →](note/quantumcircuits/3.qmd)
+Cách xây dựng cổng điều khiển, bằng hệ quả của định lý trên, mà có thể chứng minh được rằng Controlled-U bất kỳ có thể được xây dựng từ các cổng Hadamard, Phase, CNOT, và pi/8.
+:::
+
+::: {.home-card}
+### [Measurement →](note/quantumcircuits/4.qmd)
+Nguyên lý đo lường trì hoãn và Nguyên lý đo lường ngầm định.
+:::
+
+::: {.home-card}
+### [Universal quantum gates →](note/quantumcircuits/5.qmd)
+
+:::
+
+::: {.home-card}
+### [Summary of the quantum circuit model of computation →](note/quantumcircuits/6.qmd)
+
+:::
+
+::: {.home-card}
+### [Simulation of quantum systems→](note/quantumcircuits/7.qmd)
+Đã có một chương riêng ở đây [Simulation](note/simulation/index.qmd).
+:::
+:::
+
 ::: {.home-intro}
 Chương 5 : Biến đổi Fourier lượng tử
 :::
@@ -213,7 +355,7 @@ Các yếu tố để đánh giá một Quantum Computer.
 
 ::: {.home-card}
 ### [Optical cavity quantum electrodynamics →](note/quantumcomputers/5.qmd)
-Nên đọc để tìm hiểu, việc dùng atom để lưu trữ thông tin và photon để giao tiếp, sử dụng khá nhiều kiến thức QED để có thể hiểu, ngoài ra còn có kiểu mã hóa khác, là ghi trực tiếp thông tin vào trạng thái photon, sau đó dùng atom và cavity để tạo tương tác giữa các photon. Giao thức Duan-Kimble. Cavity QED đã có hậu bối là circuit QED. Hamiltonian Jaynes-Cummings được đề cập trong này.
+Nên đọc để tìm hiểu, việc dùng atom để lưu trữ thông tin và photon để giao tiếp, sử dụng khá nhiều kiến thức QED để có thể hiểu, ngoài ra còn có kiểu mã hóa khác, là ghi trực tiếp thông tin vào trạng thái photon, sau đó dùng atom và cavity để tạo tương tác giữa các photon. Giao thức Duan-Kimble. Cavity QED đã có hậu bối là circuit QED. Hamiltonian Jaynes-Cummings được đề cập trongqua này.
 :::
 
 ::: {.home-card}
