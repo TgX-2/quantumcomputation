@@ -13,9 +13,9 @@ website:
       - href: index.qmd
         text: READMEmd 
 
-      - section: "Bài báo nghiên cứu"
-        contents:
-          - file/index.qmd
+      # - section: "Bài báo nghiên cứu"
+      #   contents:
+      #     - file/index.qmd
 
       - section : "Misc."
         contents:
@@ -93,46 +93,46 @@ website:
           - note/quantumcomputers/7.qmd
           - note/quantumcomputers/8.qmd
 
-      - section : "Appendix"
-        contents:
-          - note/outro/glossary.qmd
-          - note/outro/future.qmd
-          - note/outro/questions.qmd
+      # - section : "Appendix"
+      #   contents:
+      #     - note/outro/glossary.qmd
+      #     - note/outro/future.qmd
+      #     - note/outro/questions.qmd
 
-      - section : "Future"
-        contents:
-          - note/future/simulation.qmd
-          - note/future/directions.qmd
-          - note/future/klm.qmd
-          - note/future/msgate.qmd
+      # - section : "Future"
+      #   contents:
+      #     - note/future/simulation.qmd
+      #     - note/future/directions.qmd
+      #     - note/future/klm.qmd
+      #     - note/future/msgate.qmd
 
-      - section : "Quantum Computer"
-        contents:
-          - note/future/index.qmd
-          - note/future/neutralatomtrap.qmd
-          - note/future/iontrap.qmd
-          - note/future/opticalcavityQED.qmd
-          - note/future/superconducting.qmd
-          - note/future/topologicalqubit.qmd
-          - note/future/quantumdots.qmd
-          - note/future/nvcenter.qmd
+      # - section : "Quantum Computer"
+      #   contents:
+      #     - note/future/index.qmd
+      #     - note/future/neutralatomtrap.qmd
+      #     - note/future/iontrap.qmd
+      #     - note/future/opticalcavityQED.qmd
+      #     - note/future/superconducting.qmd
+      #     - note/future/topologicalqubit.qmd
+      #     - note/future/quantumdots.qmd
+      #     - note/future/nvcenter.qmd
           
-      - section : "Simulations"
-        contents:
-          - note/simulation/index.qmd
-          - note/simulation/lie-trotter-suzuki.qmd
-          - note/simulation/mpf.qmd
-          - note/simulation/qdrift.qmd
-          - note/simulation/qflo.qmd
-          - note/simulation/taylor.qmd
-          - note/simulation/lcu.qmd
-          - note/simulation/qubitization.qmd
-          - note/simulation/qsp.qmd
-          - note/simulation/qsvt.qmd
-          - note/simulation/vqs.qmd
-          - note/simulation/tdvqa.qmd
-          - note/simulation/qflow.qmd
-          - note/simulation/quantum_walk.qmd
+      # - section : "Simulations"
+      #   contents:
+      #     - note/simulation/index.qmd
+      #     - note/simulation/lie-trotter-suzuki.qmd
+      #     - note/simulation/mpf.qmd
+      #     - note/simulation/qdrift.qmd
+      #     - note/simulation/qflo.qmd
+      #     - note/simulation/taylor.qmd
+      #     - note/simulation/lcu.qmd
+      #     - note/simulation/qubitization.qmd
+      #     - note/simulation/qsp.qmd
+      #     - note/simulation/qsvt.qmd
+      #     - note/simulation/vqs.qmd
+      #     - note/simulation/tdvqa.qmd
+      #     - note/simulation/qflow.qmd
+      #     - note/simulation/quantum_walk.qmd
           
 
 format:
